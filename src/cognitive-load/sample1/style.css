@@ -1,0 +1,85 @@
+:where(.countries) {
+    font-family: "Meiryo", "Yu Gothic", "Noto Sans JP", sans-serif;
+    color: #152a43;
+    background: #f5f7fa;
+    font-synthesis: none;
+    line-height: 1.65;
+    text-rendering: optimizeLegibility;
+}
+
+:where(.countries) * { box-sizing: border-box; }
+:where(.countries) { margin: 0; }
+:where(.countries) button, :where(.countries) select { font: inherit; }
+
+:where(.countries) .page {
+    width: min(1200px, calc(100% - 48px));
+    margin: 38px auto 52px;
+}
+
+:where(.countries) .page-header { padding-bottom: 25px; }
+:where(.countries) .technology { color: #15776d; font-size: 13px; font-weight: 700; letter-spacing: .035em; margin: 0; }
+:where(.countries) h1 { font-size: clamp(30px, 5vw, 46px); margin: 3px 0 4px; line-height: 1.25; }
+:where(.countries) h2 { font-size: 19px; line-height: 1.5; margin: 0 0 7px; }
+:where(.countries) h3 { font-size: 14px; margin: 18px 0 6px; }
+:where(.countries) p { margin: 0; color: #536779; }
+
+:where(.countries) .control-panel {
+    padding: 22px 27px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    border: 1px solid #cbd6e3;
+    border-radius: 9px;
+}
+
+:where(.countries) label { display: block; font-size: 13px; color: #536779; margin-bottom: 4px; }
+:where(.countries) .controls { display: flex; align-items: center; gap: 12px; }
+:where(.countries) select { min-width: 174px; color: #152a43; background: white; border: 1px solid #9aafc5; padding: 8px 10px; border-radius: 5px; }
+:where(.countries) button { background: #245e9f; color: #fff; font-weight: 700; padding: 8px 24px; border-radius: 5px; border: 1px solid #245e9f; cursor: pointer; }
+:where(.countries) button:hover { background: #194a82; }
+:where(.countries) button:focus-visible, :where(.countries) select:focus-visible { outline: 3px solid #6eacdf; outline-offset: 3px; }
+:where(.countries) .execution-summary { display: grid; gap: 4px; text-align: right; font-size: 14px; }
+:where(.countries) .match { color: #15776d; }
+:where(.countries) .different { color: #a44f22; }
+
+:where(.countries) .data-section { margin: 28px 0 30px; }
+:where(.countries) .data-section > p { font-size: 14px; margin: 0 0 13px; }
+:where(.countries) .table-scroll { overflow-x: auto; }
+:where(.countries) table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #cbd6e3; table-layout: fixed; }
+:where(.countries) th { color: white; background: #152a43; font-weight: 600; }
+:where(.countries) th, :where(.countries) td { border: 1px solid #cbd6e3; padding: 8px 18px; text-align: left; }
+:where(.countries) th:first-child, :where(.countries) td:first-child { text-align: center; width: 18%; }
+:where(.countries) tbody tr.selected { color: #152a43; background: #e4f0ff; font-weight: 700; }
+
+:where(.countries) .comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+:where(.countries) .pattern { min-width: 0; background: white; padding: 20px; border: 1px solid #cbd6e3; border-top: 4px solid; border-radius: 8px; }
+:where(.countries) .pattern-1 { border-top-color: #a44f22; }
+:where(.countries) .pattern-2 { border-top-color: #15776d; }
+:where(.countries) .pattern header { min-height: 85px; }
+:where(.countries) .pattern header p { font-size: 13px; }
+:where(.countries) .flow { display: grid; grid-template-rows: 40px 20px 40px 20px 40px; gap: 4px; margin: 14px 0 18px; }
+:where(.countries) .step { display: grid; place-items: center; border-radius: 4px; font-size: 14px; font-weight: 700; padding-inline: 8px; }
+:where(.countries) .search { color: #245e9f; background: #e4f0ff; }
+:where(.countries) .extract { color: #15776d; background: #e1f4f0; }
+:where(.countries) .arrow { text-align: center; color: #536779; line-height: 20px; }
+:where(.countries) .combined { grid-row: 3 / 6; display: grid; grid-template-rows: 1fr 20px 1fr; gap: 4px; padding: 5px; border: 2px solid #a44f22; border-radius: 6px; background: #fff0e2; }
+:where(.countries) .data-transfer { color: #536779; font-size: 14px; display: grid; place-items: center; text-align: center; border: 1px solid #cbd6e3; border-radius: 4px; }
+:where(.countries) .result { padding: 12px 16px; background: #f5f7fa; display: flex; align-items: center; justify-content: space-between; gap: 14px; border: 1px solid #cbd6e3; border-radius: 6px; }
+:where(.countries) .result span { color: #536779; font-size: 13px; }
+:where(.countries) .result output { color: #15776d; font-size: 23px; font-weight: 700; font-family: Consolas, "Courier New", monospace; }
+:where(.countries) pre { font-size: 12px; line-height: 1.6; background: #152a43; color: #f5f7fa; overflow-x: auto; padding: 17px 14px; border-radius: 6px; margin: 0; min-height: 328px; }
+:where(.countries) code { font-family: Consolas, "Courier New", monospace; }
+:where(.countries) .takeaway { margin-top: 25px; font-size: 16px; color: #152a43; text-align: center; font-weight: 600; }
+
+@media (max-width: 750px) {
+    :where(.countries) .page { width: calc(100% - 28px); margin-top: 25px; }
+    :where(.countries) .control-panel { align-items: flex-start; flex-direction: column; padding: 16px; }
+    :where(.countries) .execution-summary { text-align: left; }
+    :where(.countries) .comparison { grid-template-columns: 1fr; gap: 18px; }
+    :where(.countries) .pattern header { min-height: 0; }
+    :where(.countries) th, :where(.countries) td { padding: 8px 12px; }
+    :where(.countries) pre { min-height: 0; }
+    :where(.countries) .takeaway { text-align: left; }
+}

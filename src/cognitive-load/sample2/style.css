@@ -1,0 +1,36 @@
+:where(.sales) *{box-sizing:border-box}
+:where(.sales){margin:0;background:#f5f8fb;color:#152a43;font:15px/1.65 "Yu Gothic UI",Meiryo,sans-serif}
+:where(.sales) main{max-width:1460px;margin:auto;padding:22px 4%}
+:where(.sales) header,:where(.sales) .heading,:where(.sales) .actions,:where(.sales) nav,:where(.sales) .result{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+:where(.sales) header,:where(.sales) .heading{justify-content:space-between}
+:where(.sales) header{border-bottom:1px solid #ccd9e6;padding-bottom:10px;color:#136c65;letter-spacing:.06em}
+:where(.sales) header span,:where(.sales) small,:where(.sales) footer{color:#536779;font-weight:400;font-size:13px}
+:where(.sales) h1{font-size:clamp(21px,3vw,32px);margin:.6em 0}
+:where(.sales) h2{font-size:18px;margin:0}:where(.sales) small{margin-left:6px}
+:where(.sales) button,:where(.sales) select{font:inherit;color:inherit;cursor:pointer;background:white;border:1px solid #c7d5e3;border-radius:7px;padding:7px 16px}
+:where(.sales) button:hover,:where(.sales) select:hover{border-color:#15776d}
+:where(.sales) button[aria-pressed=true]{background:#152a43;color:white}
+:where(.sales) .run{background:#116f65;color:white;font-weight:bold}
+:where(.sales) .run:hover{background:#09564e}
+:where(.sales) section,:where(.sales) article{background:white;border:1px solid #d6e1ea;border-radius:12px;padding:18px;min-width:0}
+:where(.sales) .scroll,:where(.sales) pre{overflow:auto}
+:where(.sales) table{border-collapse:collapse;width:100%;margin:14px 0;white-space:nowrap;font-variant-numeric:tabular-nums}
+:where(.sales) th,:where(.sales) td{text-align:right;padding:6px 12px;border-bottom:1px solid #e1e7f0}
+:where(.sales) th:first-child{text-align:left}
+:where(.sales) thead{background:#152a43;color:white}
+:where(.sales) tbody th{font-weight:500}
+:where(.sales) tbody tr:nth-child(even){background:#f3f7fc}
+:where(.sales) .muted{color:#748195}:where(.sales) .active{color:#105d55;background:#d6f1ec;font-weight:bold}:where(.sales) .chosen{background:#15776d;color:white}
+:where(.sales) .actions span{font-size:14px}
+:where(.sales) .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+:where(.sales) article{border-top:5px solid #245e9f;--accent:#245e9f}
+:where(.sales) article+article{border-top-color:#15776d;--accent:#15776d}
+:where(.sales) article h2,:where(.sales) b{color:var(--accent)}
+:where(.sales) article p{min-height:3.3em}
+:where(.sales) .result{margin-top:10px}:where(.sales) .result code{font-size:13px}
+:where(.sales) pre{font:13px/1.75 Consolas,monospace;background:#152a43;color:white;padding:12px 0;margin:6px 0;border-radius:6px}
+:where(.sales) pre code{display:block;width:max-content;min-width:100%}
+:where(.sales) pre span{display:block;padding-right:12px}
+:where(.sales) i{display:inline-block;user-select:none;width:36px;text-align:right;margin-right:12px;color:#c7dbea;font-style:normal}
+:where(.sales) .focus{background:var(--accent)}
+@media(max-width:950px){:where(.sales) .pair{grid-template-columns:1fr}:where(.sales) button{padding:6px 10px}:where(.sales) nav{gap:5px;font-size:14px}:where(.sales) section,:where(.sales) article{padding:10px}:where(.sales) article p{min-height:0}}

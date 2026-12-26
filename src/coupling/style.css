@@ -1,0 +1,48 @@
+:where(.coupling) {
+  font-family: "Meiryo", "Yu Gothic", system-ui, sans-serif;
+  color: #18334a;
+  background: #f4f7fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-size: 16px;
+}
+:where(.coupling) * { box-sizing: border-box; }
+:where(.coupling) { margin: 0; min-width: 320px; }
+:where(.coupling) .page { width: min(1200px, 100%); margin: auto; padding: 40px 28px; }
+:where(.coupling) .page-header { border-top: 6px solid #007e83; padding-top: 22px; margin-bottom: 28px; }
+:where(.coupling) h1 { margin: 0; font-size: clamp(27px, 4vw, 40px); color: #10243b; }
+:where(.coupling) .page-header p { margin: 10px 0 0; color: #516577; line-height: 1.65; }
+:where(.coupling) .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+:where(.coupling) button, :where(.coupling) input { font: inherit; }
+:where(.coupling) button { cursor: pointer; background: #007e83; border: 1px solid #007e83; color: white; padding: 10px 16px; border-radius: 6px; font-weight: bold; white-space: nowrap; }
+:where(.coupling) button:hover { filter: brightness(.94); }
+:where(.coupling) button:focus-visible, :where(.coupling) input:focus-visible { outline: 3px solid #168eac; outline-offset: 2px; }
+:where(.coupling) .tabs { display: flex; gap: 4px; border: 1px solid #cfd8e2; border-radius: 8px; background: #fff; padding: 4px; }
+:where(.coupling) .tabs button { border-color: transparent; background: transparent; color: #516577; }
+:where(.coupling) .tabs button[aria-pressed="true"] { background: #10243b; color: white; }
+:where(.coupling) .reset { color: #18334a; border-color: #cfd8e2; background: #fff; font-weight: 500; }
+:where(.coupling) .instruction { color: #516577; margin: 18px 0 22px; line-height: 1.6; }
+:where(.coupling) .comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }
+:where(.coupling) .example { --accent: #007e83; --tint: #e0f3f2; border: 1px solid #cfd8e2; border-top: 5px solid var(--accent); border-radius: 9px; background: #fff; overflow: hidden; }
+:where(.coupling) .example.tight { --accent: #cb414a; --tint: #fceaec; }
+:where(.coupling) .example-header { background: var(--tint); padding: 18px 22px; min-height: 125px; }
+:where(.coupling) .example-header h2 { margin: 0 0 8px; color: var(--accent); font-size: 24px; }
+:where(.coupling) .example-header p { margin: 0; line-height: 1.55; font-size: 15px; }
+:where(.coupling) .example-body { padding: 22px; display: grid; gap: 22px; }
+:where(.coupling) form { display: flex; align-items: center; gap: 8px; }
+:where(.coupling) input { min-width: 0; flex: 1; border: 1px solid #b8c7d5; border-radius: 6px; padding: 10px 12px; color: #18334a; }
+:where(.coupling) table { border-collapse: collapse; width: 100%; table-layout: fixed; }
+:where(.coupling) th { background: #e7eef4; text-align: left; font-weight: 700; }
+:where(.coupling) th, :where(.coupling) td { border: 1px solid #cfd8e2; padding: 10px 12px; overflow-wrap: anywhere; }
+:where(.coupling) .stored-data { border-top: 1px solid #cfd8e2; padding-top: 16px; }
+:where(.coupling) .stored-data h3 { margin: 0 0 8px; font-size: 16px; }
+:where(.coupling) pre { background: #10243b; color: #f1f6fa; margin: 0; padding: 16px; border-radius: 6px; min-height: 78px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 15px; line-height: 1.6; }
+@media (max-width: 800px) {
+  :where(.coupling) .page { padding: 22px 14px; }
+  :where(.coupling) .comparison { grid-template-columns: 1fr; }
+  :where(.coupling) .example-header { min-height: auto; }
+}
+@media (max-width: 380px) {
+  :where(.coupling) .tabs { width: 100%; }
+  :where(.coupling) .tabs button { flex: 1; font-size: 13px; padding: 8px; }
+}
